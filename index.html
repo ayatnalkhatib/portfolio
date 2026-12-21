@@ -27,722 +27,550 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&display=swap"
       rel="stylesheet"
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,300&family=IBM+Plex+Mono:wght@400&family=Poppins:wght@400&display=swap"
+      rel="stylesheet"
+    />
   </head>
+
   <body>
-    <section id="container">
-      <!-- Navbar + Home hero -->
-      <div id="navbar">
-        <div id="tabs" class="sectiontab">
-          <div class="logo">
-            <a href="#home"><img src="asset/img/logo.png" alt="Logo" /></a>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div id="tabs">
+      <div class="logo">
+        <a href="#home"
+          ><img src="asset/img/logo.png" alt="Ayat Alkhatib, home"
+        /></a>
+      </div>
+      <button
+        id="menuBtn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        Menu
+      </button>
+      <nav id="nav" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <main id="main">
+      <header id="home">
+        <h1>Ayat Alkhatib 🤗</h1>
+        <h2 class="role">
+          Web Developer | Digital Accessibility &amp; Inclusive Technology
+        </h2>
+        <p class="pitch">
+          Information Science graduate with application development experience
+          and knowledge of HTML, CSS, JavaScript, Java, Python, and WCAG
+          accessibility standards. I build inclusive web applications that
+          people of all abilities can use.
+        </p>
+        <a class="btn" href="documents/resume/resume.pdf">View Resume 📇</a>
+      </header>
+
+      <section id="projects" class="section" aria-labelledby="projects-h">
+        <div class="inner">
+          <h2 class="title" id="projects-h">Projects</h2>
+          <div class="featured">
+            <article class="fcard">
+              <img
+                src="asset/img/mafiabg.jpg"
+                alt="A shadowy figure holding a gun, symbolizing the mystery and suspense of Mafia: Dead of Night."
+              />
+              <div class="body">
+                <h3>Mafia Game</h3>
+                <p>
+                  A social deduction game that runs in the browser with no
+                  download. Players share a lobby, chat, and vote live while a
+                  speech-synthesis narrator announces each phase.
+                </p>
+                <ul class="tags">
+                  <li>Firebase</li>
+                  <li>JavaScript</li>
+                  <li>Real-time</li>
+                </ul>
+                <div class="links">
+                  <a>GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fcard">
+              <img
+                src="asset/img/uv.jpg"
+                alt="Color-coded UV index chart for a searched city"
+              />
+              <div class="body">
+                <h3>UV Index Tracker</h3>
+                <p>
+                  Search a city to see past and future UV levels in color-coded
+                  tables and interactive charts.
+                </p>
+                <ul class="tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="links">
+                  <a href="capstone/uv-tracker/index.html">Live demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fcard">
+              <img
+                src="asset/img/space.jpg"
+                alt="Space-themed header from the ASGC website"
+              />
+              <div class="body">
+                <h3>ASGC Website Redesign</h3>
+                <p>
+                  Capstone team project. I contributed to the design process and
+                  built the redesigned site in WordPress.
+                </p>
+                <ul class="tags">
+                  <li>WordPress</li>
+                  <li>Team project</li>
+                </ul>
+                <div class="links">
+                  <a href="https://web-projects.net/odyssey-design/"
+                    >Live site</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="fcard">
+              <img
+                src="asset/img/buffalo.jpg"
+                alt="Landscape from the Buffalo River website"
+              />
+              <div class="body">
+                <h3>Buffalo River Website</h3>
+                <p>
+                  A team-built website focused on layout, interactivity, and
+                  visual presentation.
+                </p>
+                <ul class="tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <div class="links">
+                  <a href="web-dev/buffaloriver/index.html">Live demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fcard">
+              <img
+                src="asset/img/currency-value.jpg"
+                alt="Chart comparing currency exchange rates over time"
+              />
+              <div class="body">
+                <h3>Currency History</h3>
+                <p>
+                  Compare exchange rates over time with interactive charts and
+                  date selection.
+                </p>
+                <ul class="tags">
+                  <li>JavaScript</li>
+                  <li>Charts</li>
+                </ul>
+                <div class="links">
+                  <a href="program/currency-value-history/index.html"
+                    >Live demo</a
+                  >
+                </div>
+              </div>
+            </article>
           </div>
 
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#document">Resume</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <!-- Home section remains inside navbar -->
-        <div id="home" class="section">
-          <h1>Ayat Alkhatib 🤗</h1>
-          <h4>Information Science Student | Web Developer</h4>
-          <p class="pitch">
-            <span class="line"
-              >I’m an Information Science student who enjoys creating clean,
-              accessible, and user-friendly web experiences.</span
+          <div class="more">
+            <h3>More projects</h3>
+            <div
+              class="filter-buttons"
+              role="group"
+              aria-label="Filter projects"
             >
-            <span class="line"
-              >I love learning new technologies, experimenting with design, and
-              turning ideas into real projects.</span
-            >
-          </p>
-          <div id="socials" class="btn">
-            <ul>
-              <li><a href="documents/resume/resume.pdf"> View Resume 📇</a></li>
+              <button type="button" data-filter="all" aria-pressed="true">
+                All
+              </button>
+              <button type="button" data-filter="web" aria-pressed="false">
+                Web
+              </button>
+              <button type="button" data-filter="prog" aria-pressed="false">
+                Programming
+              </button>
+              <button type="button" data-filter="database" aria-pressed="false">
+                Database
+              </button>
+              <button type="button" data-filter="written" aria-pressed="false">
+                Written
+              </button>
+              <button
+                type="button"
+                data-filter="softskill"
+                aria-pressed="false"
+              >
+                Soft Skills
+              </button>
+            </div>
+            <ul id="projList">
+              <li data-category="web">
+                <a href="web-dev/microsite/index.html">Microsite</a
+                ><span
+                  >HTML, CSS, and JavaScript with AI-generated content.</span
+                >
+              </li>
+              <li data-category="web">
+                <a href="web-dev/web-1/index.html">Web-1</a
+                ><span>A simple styled webpage with navigation.</span>
+              </li>
+              <li data-category="prog">
+                <a href="program/calculator/index.html">Calculator</a
+                ><span
+                  >JavaScript calculator with alerts and a clear button.</span
+                >
+              </li>
+              <li data-category="prog">
+                <a
+                  href="program/python/student-score-tracker/student-score-tracker.zip"
+                  >Student Score Tracker</a
+                ><span
+                  >Python program that reads scores, averages them, and prints
+                  letter grades.</span
+                >
+              </li>
+              <li data-category="prog">
+                <a href="program/java/interfacepresentation.zip"
+                  >Interface Development</a
+                ><span>Team Java Swing app for managing travel packages.</span>
+              </li>
+              <li data-category="database">
+                <a
+                  href="database/online-car-database/online-car-database-project.pdf"
+                  >Online Car Database</a
+                ><span
+                  >Oracle car rental schema in 3NF with eight SQL queries.</span
+                >
+              </li>
+              <li data-category="database">
+                <a
+                  href="database/south-aniversity-autorama-safety-products/autorama-safety.pdf"
+                  >Autorama Sales Report</a
+                ><span
+                  >Google Sheets formulas and charts for retail products.</span
+                >
+              </li>
+              <li data-category="database">
+                <a href="database/ticket-sale/ticket-sales.pdf">Ticket Sales</a
+                ><span>Multi-sheet workbook comparing three locations.</span>
+              </li>
+              <li data-category="database">
+                <a href="database/jewelry/jewelry.pdf">Jewelry Inventory</a
+                ><span>Inventory analysis with conditional formatting.</span>
+              </li>
+              <li data-category="written">
+                <a href="written/finding-home/finding-home.pdf">Finding Home</a
+                ><span
+                  >Narrative essay on cultural adjustment after moving to the
+                  U.S.</span
+                >
+              </li>
+              <li data-category="written">
+                <a href="written/dialogic-argument/final-dialogic-argument.pdf"
+                  >Balancing Technology and Tradition</a
+                ><span
+                  >Dialogic argument on blending technology with traditional
+                  learning.</span
+                >
+              </li>
+              <li data-category="written">
+                <a href="written/cultural-festivals/cultural-fest-essay.pdf"
+                  >Cultural Festivals</a
+                ><span
+                  >How festivals build community and support local
+                  culture.</span
+                >
+              </li>
+              <li data-category="written">
+                <a href="written/project-charter/uv-tracker.pdf"
+                  >UV Tracker Project Charter</a
+                ><span>Charter for a web-based UV exposure tracker.</span>
+              </li>
+              <li data-category="written">
+                <a
+                  href="written/ai-assisted-game-development/ai-assisted-game-development.pdf"
+                  >AI Game Experiment</a
+                ><span>Report on AI-assisted game development and ethics.</span>
+              </li>
+              <li data-category="written">
+                <a href="written/fake-news/fakenews_a_literaturereview.pdf"
+                  >Fake News: A Literature Review</a
+                ><span>APA-style review of three journal articles.</span>
+              </li>
+              <li data-category="softskill">
+                <a
+                  href="soft-skill/human-computer-interface/interface-final-development.pdf"
+                  >Java Interface Presentation</a
+                ><span>Team presentation of our Java interface.</span>
+              </li>
+              <li data-category="softskill">
+                <a
+                  href="soft-skill/buffaloriver-prese/Digital-Natives-Web-Presentation.pptx.pdf"
+                  >Buffalo River Presentation</a
+                ><span>Team presentation of the Buffalo River site.</span>
+              </li>
+              <li data-category="softskill">
+                <a href="soft-skill/uv-tracker/uv-tracker.pdf"
+                  >UV Tracker Presentation</a
+                ><span>Design and usability presentation for the UV tool.</span>
+              </li>
             </ul>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- Projects Section -->
-
-      <div id="projects" class="section">
-        <h2>Projects</h2>
-
-        <div class="filter-buttons">
-          <button class="active" data-filter="all">All</button>
-          <button data-filter="written">Written</button>
-          <button data-filter="softskill">Soft Skills</button>
-          <button data-filter="web">Web</button>
-          <button data-filter="prog">Programming</button>
-          <button data-filter="database">Database</button>
-          <button data-filter="capstone">Capstone</button>
-        </div>
-
-        <div class="project-grid">
-          <!--Written Projects-->
-          <div class="project-item" data-category="written">
-            <a href="written/finding-home/finding-home.pdf">
-              <img
-                src="written/img/home.jpeg"
-                class="project-img"
-                alt="written-img"
-              />
-              <div class="overlay">
-                <p>
-                  A narrative essay that examines cultural adjustment and
-                  emotional growth after relocating from the Middle East to the
-                  United States.
-                </p>
-              </div>
-              <div class="project-name">Finding Home</div>
-            </a>
+      <section id="experience" class="section" aria-labelledby="exp-h">
+        <div class="inner">
+          <h2 class="title" id="exp-h">Experience</h2>
+          <div class="job">
+            <h3>Founder, Mafia Game</h3>
+            <p class="meta">May 2025 to present</p>
+            <ul>
+              <li>
+                Built real-time lobby sync, live chat, and voting with Firebase.
+              </li>
+              <li>Added speech-synthesis narration for phase changes.</li>
+              <li>
+                Made an accessible, mobile-responsive front end that needs no
+                download.
+              </li>
+            </ul>
           </div>
-
-          <div class="project-item" data-category="written">
-            <a href="written/dialogic-argument/final-dialogic-argument.pdf">
-              <img
-                src="written/img/diao.jpg"
-                class="project-img"
-                alt="written-img"
-              />
-              <div class="overlay">
-                <p>
-                  This dialogic argument highlights the need to balance
-                  technology and traditional learning to give students the best
-                  educational experience.
-                </p>
-              </div>
-              <div class="project-name">Balancing Technology and Tradition</div>
-            </a>
+          <div class="job">
+            <h3>Application Developer Intern, USAble Life</h3>
+            <p class="meta">June to October 2026</p>
+            <ul>
+              <li>
+                Upgraded web applications to .NET 10 and wrote modular
+                TypeScript following team patterns and standards.
+              </li>
+              <li>
+                Managed automated package updates with Dependabot, writing user
+                stories and CM tickets and testing patches for deployment.
+              </li>
+              <li>
+                Ran Git workflows, resolved merge conflicts, and reviewed pull
+                requests to keep the codebase stable.
+              </li>
+              <li>
+                Applied web accessibility standards across user interfaces.
+              </li>
+            </ul>
           </div>
-
-          <div class="project-item" data-category="written">
-            <a href="written/cultural-festivals/cultural-fest-essay.pdf">
-              <img
-                src="written/img/cultural-fes.jpg"
-                class="project-img"
-                alt="written-img"
-              />
-              <div class="overlay">
-                <p>
-                  This project highlights how cultural festivals foster
-                  community connections, celebrate traditions, and support local
-                  culture and economy.
-                </p>
-              </div>
-              <div class="project-name">Cultural Festivals</div>
-            </a>
+          <div class="job">
+            <h3>B.S. Information Science, UA Little Rock</h3>
+            <p class="meta">
+              Graduated December 2026. Chancellor’s Leadership Corps Scholar
+            </p>
           </div>
-
-          <div class="project-item" data-category="written">
-            <a href="written/project-charter/uv-tracker.pdf">
-              <img
-                src="written/img/project-chart.jpg"
-                class="project-img"
-                alt="written-img"
-              />
-              <div class="overlay">
-                <p>
-                  Develop a web-based UV tracker for patients to monitor past,
-                  current, and projected exposure to support health and safety.
-                </p>
-              </div>
-              <div class="project-name">Project charter</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="written">
-            <a
-              href="written/ai-assisted-game-development/ai-assisted-game-development.pdf"
+          <div class="docs">
+            <a class="btn sm" href="documents/resume/resume.pdf"
+              >Resume (PDF)</a
             >
-              <img
-                src="written/img/game-dev.jpg"
-                class="project-img"
-                alt="written-img"
-              />
-              <div class="overlay">
-                <p>
-                  This report outlines the development of an AI-assisted game
-                  and the ethical role of AI as a collaborator.
-                </p>
-              </div>
-              <div class="project-name">AI Game Experiment</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="written">
-            <a href="written/fake-news/fakenews_a_literaturereview.pdf">
-              <img
-                src="written/img/fake-news.jpeg"
-                class="project-img"
-                alt="written-img"
-              />
-              <div class="overlay">
-                <p>
-                  APA-style literature review on fake news comparing three
-                  journal articles and their key findings.
-                </p>
-              </div>
-              <div class="project-name">Fake News: A Literature Review</div>
-            </a>
-          </div>
-
-          <!--Soft Skills Projects-->
-
-          <div class="project-item" data-category="softskill">
-            <a
-              href="soft-skill/human-computer-interface/interface-final-development.pdf"
+            <a class="btn sm" href="documents/resume/resume.docx"
+              >Resume (Word)</a
             >
-              <img
-                src="soft-skill/img/seo-galaxy-R10-3wYGgEE-unsplash.jpg"
-                class="project-img"
-                alt="softskill-img"
-              />
-              <div class="overlay">
-                <p>
-                  Presented our Java project interface as a team using Google
-                  Slides, emphasizing collaboration and communication.
-                </p>
-              </div>
-              <div class="project-name">Java Interface Presentation</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="softskill">
-            <a
-              href="soft-skill/buffaloriver-prese/Digital-Natives-Web-Presentation.pptx.pdf"
+            <a class="btn sm" href="documents/cover-letter/cover-letter.pdf"
+              >Cover letter</a
             >
-              <img
-                src="soft-skill/img/present-buffalo.jpg"
-                class="project-img"
-                alt="softskill-img"
-              />
-              <div class="overlay">
-                <p>
-                  Presented our Buffalo River website as a team using Google
-                  Slides, emphasizing collaboration and communication.
-                </p>
-              </div>
-              <div class="project-name">Buffalo River Presentation</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="softskill">
-            <a href="soft-skill/uv-tracker/uv-tracker.pdf">
-              <img
-                src="soft-skill/img/uv.png"
-                class="project-img"
-                alt="softskill-img"
-              />
-              <div class="overlay">
-                <p>
-                  A presentation on a web-based UV Tracker tool, demonstrating
-                  design, usability, and human-computer interaction principles
-                  to help patients manage sun exposure.
-                </p>
-              </div>
-              <div class="project-name">Uv-Tracker Presentation</div>
-            </a>
-          </div>
-
-          <!--Web Projects-->
-          <div class="project-item" data-category="web">
-            <a href="web-dev/microsite/index.html">
-              <img
-                src="asset/img/micrositebg.jpg"
-                class="project-img"
-                alt="web-img"
-              />
-              <div class="overlay">
-                <p>
-                  A microsite showcasing HTML, CSS, and JavaScript skills with
-                  AI-generated content. Focused on demonstrating coding ability.
-                </p>
-              </div>
-              <div class="project-name">Microsite</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="web">
-            <a href="web-dev/buffaloriver/index.html">
-              <img
-                src="asset/img/buffalo.jpg"
-                class="project-img"
-                alt="web-img"
-              />
-              <div class="overlay">
-                <p>
-                  Collaborated in a team to design and build a Buffalo River
-                  website using HTML, CSS, and JavaScript, focusing on layout,
-                  interactivity, and visual presentation.
-                </p>
-              </div>
-              <div class="project-name">buffaloriver</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="web">
-            <a href="web-dev/web-1/index.html">
-              <img
-                src="asset/img/web-1.jpg"
-                class="project-img"
-                alt="web-img"
-              />
-              <div class="overlay">
-                <p>
-                  This project showcases a simple webpage built with HTML and
-                  CSS, featuring navigation links, organized content, and a
-                  styled layout.
-                </p>
-              </div>
-              <div class="project-name">Web-1</div>
-            </a>
-          </div>
-
-          <!--Programming Projects-->
-          <div class="project-item" data-category="prog">
-            <a href="program/calculator/index.html">
-              <img
-                src="asset/img/calculator.jpg"
-                class="project-img"
-                alt="prog-img"
-              />
-              <div class="overlay">
-                <p>
-                  A JavaScript calculator with addition, subtraction,
-                  multiplication, and division. Includes alerts and clear button
-                  for easy use.
-                </p>
-              </div>
-              <div class="project-name">Calculator</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="prog">
-            <a href="program/currency-value-history/index.html">
-              <img
-                src="asset/img/currency-value.jpg"
-                class="project-img"
-                alt="prog-img"
-              />
-              <div class="overlay">
-                <p>
-                  A tool to compare currency exchange rates over time with
-                  interactive charts and date selection. Built with JavaScript.
-                </p>
-              </div>
-              <div class="project-name">Currency History</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="prog">
-            <a
-              href="program/python/student-score-tracker/student-score-tracker.zip"
-            >
-              <img
-                src="asset/img/score-tracker.jpg"
-                class="project-img"
-                alt="prog-img"
-              />
-              <div class="overlay">
-                <p>
-                  A Python program that reads student data and scores from text
-                  files, calculates averages and letter grades, and displays a
-                  formatted table of results.
-                </p>
-              </div>
-              <div class="project-name">Student Score Tracker</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="prog">
-            <a href="program/java/interfacepresentation.zip">
-              <img
-                src="asset/img/java.jpg"
-                class="project-img"
-                alt="prog-img"
-              />
-              <div class="overlay">
-                <p>
-                  A collaborative Java Swing project where our team built a
-                  multi-panel interface for managing travel packages and
-                  experiences, with each member implementing at least one
-                  functional interactive event.
-                </p>
-              </div>
-              <div class="project-name">Interface Development</div>
-            </a>
-          </div>
-
-          <!--DataBase Projects-->
-          <div class="project-item" data-category="database">
-            <a
-              href="database/south-aniversity-autorama-safety-products/autorama-safety.pdf"
-            >
-              <img
-                src="database/img/autorama-sales.png"
-                class="project-img"
-                alt="database-img"
-              />
-              <div class="overlay">
-                <p>
-                  Developed a Google Sheets project to calculate and visualize
-                  retail product values, totals, and percentages using formulas
-                  and charts.
-                </p>
-              </div>
-              <div class="project-name">Autorama Sales Report</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="database">
-            <a href="database/ticket-sale/ticket-sales.pdf">
-              <img
-                src="database/img/tickets-sales.png"
-                class="project-img"
-                alt="database-img"
-              />
-              <div class="overlay">
-                <p>
-                  Created a multi-sheet Google Sheets workbook to calculate and
-                  visualize ticket sales across three locations using formulas,
-                  absolute referencing, and charts.
-                </p>
-              </div>
-              <div class="project-name">Ticket Sale</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="database">
-            <a href="database/jewelry/jewelry.pdf">
-              <img
-                src="database/img/jewelry.png"
-                class="project-img"
-                alt="database-img"
-              />
-              <div class="overlay">
-                <p>
-                  Built a detailed Google Sheets project for inventory
-                  management and data analysis using formulas, conditional
-                  formatting, and visualizations.
-                </p>
-              </div>
-              <div class="project-name">Jewelry</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="database">
-            <a
-              href="database/online-car-database/online-car-database-project.pdf"
-            >
-              <img
-                src="database/img/online-car-rental.jpg"
-                class="project-img"
-                alt="database-img"
-              />
-              <div class="overlay">
-                <p>
-                  This project implements a car rental system in an Oracle
-                  database using a 3NF-certified relational schema. It includes
-                  eight SQL queries designed to manage inventory and analyze
-                  rental transactions.
-                </p>
-              </div>
-              <div class="project-name">online Car Database</div>
-            </a>
-          </div>
-
-          <!--Capstone-->
-
-          <div class="project-item" data-category="capstone">
-            <a href=" https://web-projects.net/odyssey-design/">
-              <img
-                src="asset/img/space.jpg"
-                class="project-img"
-                alt="capstone-img"
-              />
-              <div class="overlay">
-                <p>
-                  Collaborated with a team to redesign the ASGC website,
-                  contributing to both the design process and implementing the
-                  site using WordPress.
-                </p>
-              </div>
-              <div class="project-name">ASGC</div>
-            </a>
-          </div>
-
-          <div class="project-item" data-category="capstone">
-            <a href="capstone/uv-tracker/index.html">
-              <img
-                src="asset/img/uv.jpg"
-                class="project-img"
-                alt="capstone-img"
-              />
-              <div class="overlay">
-                <p>
-                  Using HTML, CSS, and JavaScript, this UV Tracker shows past
-                  and future UV index levels for searched cities. It includes
-                  color-coded tables and interactive charts for easy
-                  visualization.
-                </p>
-              </div>
-              <div class="project-name">UV Index Tracker Tool</div>
-            </a>
           </div>
         </div>
-      </div>
+      </section>
 
-      <!-- Skills Section -->
-      <section id="skills" class="section">
-        <h2>My Skills</h2>
-        <div class="skills-wrapper">
-          <div class="skills-group">
-            <h3>Technical Skills</h3>
-            <div class="bubble-container tech">
-              <div class="skill-bubble">.NET(.NET8/ .NET10)</div>
-              <div class="skill-bubble">HTML5/CSS3</div>
-              <div class="skill-bubble">Firebase</div>
-              <div class="skill-bubble">Web Accessibility</div>
-              <div class="skill-bubble">Git / GitHub</div>
-              <div class="skill-bubble">Agile/ Scrum</div>
-              <div class="skill-bubble">TypeScript</div>
-              <div class="skill-bubble">Database Management</div>
-              <div class="skill-bubble">Responsive Web Design</div>
-              <div class="skill-bubble">SQL/ Oracle PL/SQL</div>
-              <div class="skill-bubble">Target Process</div>
-              <div class="skill-bubble">Change Management (CM) System</div>
+      <section id="skills" class="section" aria-labelledby="skills-h">
+        <div class="inner">
+          <h2 class="title" id="skills-h">My Skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3>Code &amp; Data</h3>
+              <ul>
+                <li>.NET 8 / .NET 10</li>
+                <li>TypeScript</li>
+                <li>HTML5 / CSS3</li>
+                <li>SQL / Oracle PL/SQL</li>
+                <li>Firebase</li>
+                <li>Database Management</li>
+              </ul>
             </div>
-          </div>
-          <div class="skills-group">
-            <h3>Soft Skills</h3>
-            <div class="bubble-container soft">
-              <div class="skill-bubble">Teamwork</div>
-              <div class="skill-bubble">Attention to Detail</div>
-              <div class="skill-bubble">Communication</div>
-              <div class="skill-bubble">Time Management</div>
-              <div class="skill-bubble">Problem Solving</div>
-              <div class="skill-bubble">Leadership</div>
-              <div class="skill-bubble">Critical Thinking</div>
-              <div class="skill-bubble">Adaptability</div>
-              <div class="skill-bubble">Active Listening</div>
-              <div class="skill-bubble">Willingness to Learn</div>
+            <div class="skill-card">
+              <h3>Accessibility &amp; Design</h3>
+              <ul>
+                <li>Web Accessibility</li>
+                <li>WCAG Standards</li>
+                <li>Responsive Design</li>
+                <li>UI/UX Design</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Tools &amp; Process</h3>
+              <ul>
+                <li>Git / GitHub</li>
+                <li>Agile / Scrum</li>
+                <li>Target Process</li>
+                <li>Change Management (CM)</li>
+              </ul>
+            </div>
+            <div class="skill-card wide">
+              <h3>Soft Skills</h3>
+              <ul>
+                <li>Teamwork</li>
+                <li>Communication</li>
+                <li>Leadership</li>
+                <li>Problem Solving</li>
+                <li>Critical Thinking</li>
+                <li>Adaptability</li>
+                <li>Attention to Detail</li>
+                <li>Time Management</li>
+                <li>Active Listening</li>
+                <li>Willingness to Learn</li>
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- About Section -->
-      <div id="about" class="section">
-        <h2>About Me</h2>
-        <div id="about-content">
-          <img src="asset/img/photo.jpg" alt="self-img" class="self-img" />
-          <div class="about-info">
-            <p>
-              I’m a student at UALR majoring in Information Science with a minor
-              in Information Technology. My journey into tech began when I felt
-              stuck and decided to try something new, and once I discovered
-              programming, I was hooked. Exploring how things work behind the
-              scenes in both front-end and back-end development revealed my
-              passion for problem-solving and creating through code. I love
-              building websites with HTML, CSS, and JavaScript, and I get
-              excited about turning ideas into real, tangible projects. I’m also
-              curious about areas like game development and product design and
-              hope to explore them further as I grow. While I’m still shaping my
-              exact path, I’m driven by learning, building, and continually
-              challenging myself in tech.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Documents Section -->
-      <div id="document" class="section">
-        <h1>Ayat Alkhatib</h1>
-        <div class="contact-info-wrapper">
-          <div class="contact-info">
-            <div class="format">
-              <a href="documents/resume/resume.docx"> Resume Docx</a>
-            </div>
-            <a href="tel:5015043018">(501) 504-3018</a>
-            <a href="mailto:ayatnalkhatib@gmail.com">ayatnalkhatib@gmail.com</a>
-            <a href="https://ayatnalkhatib.github.io/portfolio/">Portfolio</a>
-            <div class="format">
-              <a href="documents/resume/resume.pdf"> Resume PDF</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="doc-wrapper">
-          <div class="resumes-sec">
-            <div class="sec-one">
+      <section id="about" class="section" aria-labelledby="about-h">
+        <div class="inner">
+          <h2 class="title" id="about-h">About Me</h2>
+          <div class="about">
+            <div class="about-info">
               <p>
-                Software & Web Developer with hands-on experience in full-stack
-                web applications, UI/UX design, and .NET/TypeScript development.
+                I’m an Information Science graduate with a background in
+                application development and a passion for using technology to
+                create meaningful and engaging experiences.
               </p>
-
-              <h3>Skills</h3>
               <p>
-                .NET (.NET 8 / .NET 10) | TypeScript | HTML5 / CSS3 | Real-time
-                database management | Firebase | Responsive Web Design | Web
-                Accessibility | SQL / Oracle PL/SQL | Git / GitHub | Target
-                Process | Agile / Scrum | Change Management (CM) Systems
+                My interest in technology grew through exploring programming and
+                discovering how code can bring ideas to life. I enjoy developing
+                websites and applications, working across front-end and back-end
+                technologies, and finding creative solutions to problems.
               </p>
-
-              <h3>Education</h3>
-              <h5>
-                <span class="p-weight"
-                  ><a href="http://ualr.edu">UA Little Rock</a></span
-                >
-                -
-                <span class="style">BASc, Information Science</span>
-              </h5>
-              <p>December 2026, Little Rock</p>
-              <!--<p>Focus on using data and technology to improve decision-making, systems, and user experiences.</p>-->
-              <h3>Awards</h3>
-              <h5>
-                <span class="award-s"
-                  >Chancellor’s Leadership Corps Scholar, University of Arkansas
-                  at Little Rock</span
-                >
-              </h5>
+              <p>
+                My technical background includes HTML, CSS, JavaScript, Java,
+                and Python, along with knowledge of WCAG accessibility
+                standards. I’m particularly interested in digital accessibility
+                and inclusive technology, with the goal of creating web
+                experiences that are usable and welcoming to people of all
+                abilities.
+              </p>
+              <p>
+                I’m also passionate about gaming, storytelling, and creativity,
+                and I’m interested in exploring game development and the process
+                of creating interactive experiences. I’m especially intrigued by
+                the possibilities of making games more accessible and inclusive
+                for players with disabilities.
+              </p>
+              <p>
+                I’m excited to continue learning, developing my technical
+                skills, and exploring opportunities in web development, digital
+                accessibility, and game development. Ultimately, I want to
+                contribute to technology that is creative, engaging, accessible,
+                and makes a positive difference in people’s lives.
+              </p>
             </div>
-
-            <div class="sec-two">
-              <h3>Experience</h3>
-
-              <h5>
-                <span class="p-weight">Mafia Game - Full-Scale Web Game Development</span> 
-              </h5>
-              <p>Founder | May 2025 - Present</p>
-              <ul>
-                <li>
-                  Programmed real-time social deduction mechanics and lobby
-                  syncing using Firebase.
-                </li>
-                <li>
-                  Integrated live chat and voting systems to enable instant
-                  player interaction.
-                </li>
-                <li>
-                  Added speech synthesis technology for dynamic voiceover
-                  narration during phase shifts.
-                </li>
-                <li>
-                  Developed an accessible, mobile-responsive front end
-                  (HTML/CSS/JS) that requires zero downloads.
-                </li>
-              </ul>
-
-              <h5>
-                <span class="p-weight">USAble Life</span>
-              </h5>
-              <p>APPLICATION DEVELOPER INTERN | June 2026 - October 2026</p>
-              <ul>
-                <li>
-                  Upgraded web applications to .NET 10 and wrote modular
-                  TypeScript following team design patterns and standards.
-                </li>
-                <li>
-                  Managed automated package updates via Dependabot, authoring
-                  user stories, CM tickets, and testing patches for deployment.
-                </li>
-                <li>
-                  Executed Git version control workflows, resolved complex merge
-                  conflicts, and conducted PR reviews to ensure codebase
-                  stability.
-                </li>
-                <li>
-                  Executed Git version control workflows, resolved complex merge
-                  conflicts, and conducted PR reviews to ensure codebase
-                  stability.
-                </li>
-                <li>
-                  Implemented web accessibility standards across user
-                  interfaces, leveraging dev formatting tools to enhance
-                  inclusivity and code quality.
-                </li>
-              </ul>
-            </div>
+            <img
+              class="self-img"
+              src="asset/img/photo.jpg"
+              alt="Portrait of Ayat Alkhatib"
+            />
           </div>
         </div>
-      </div>
-      <!-- Contact Section -->
-      <div id="contact" class="section">
-        <h2>Feel free to Reach out</h2>
-        <form
-          action="https://formspree.io/f/xdklrbbl"
-          method="POST"
-          class="contact-form"
-        >
-          <label
-            >Name: <br /><input
-              type="text"
-              id="name"
-              name="name"
-              required
-              placeholder="Your Full Name"
-          /></label>
-          <label
-            >Email: <br /><input
-              type="email"
-              name="email"
-              placeholder="Your Email"
-          /></label>
-          <label
-            >Subject: <br /><input
-              type="text"
-              name="email"
-              placeholder="Subject"
-          /></label>
-          <label
-            >Message: <br /><textarea
-              name="message"
-              placeholder="Write your message..."
-            ></textarea>
-          </label>
-          <button type="submit">Submit</button>
-        </form>
-      </div>
-    </section>
+      </section>
 
-    <!--Footer-->
-    <footer id="colophon">
+      <section id="contact" class="section" aria-labelledby="contact-h">
+        <div class="inner">
+          <h2 class="title" id="contact-h">Feel free to reach out</h2>
+          <form
+            action="https://formspree.io/f/xdklrbbl"
+            method="POST"
+            class="contact-form"
+          >
+            <label
+              >Name
+              <input
+                type="text"
+                name="name"
+                autocomplete="name"
+                placeholder="Your full name"
+                required
+            /></label>
+            <label
+              >Email
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                placeholder="Your email"
+                required
+            /></label>
+            <label
+              >Subject <input type="text" name="subject" placeholder="Subject"
+            /></label>
+            <label
+              >Message
+              <textarea
+                name="message"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+            </label>
+            <button type="submit">Send message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
       <div class="footer-con">
-        <a href="https://www.linkedin.com/in/ayat-alkhatib" title="Linkedin"
-          ><img src="asset/img/linked-removebg-preview.png" alt="linkedin"
+        <a href="https://www.linkedin.com/in/ayat-alkhatib" title="LinkedIn"
+          ><img src="asset/img/linked-removebg-preview.png" alt="LinkedIn"
         /></a>
-        <a href="https://github.com/ayatnalkhatib" title="Github"
-          ><img src="asset/img/github-svg.png" alt="github"
+        <a href="https://github.com/ayatnalkhatib" title="GitHub"
+          ><img src="asset/img/github-svg.png" alt="GitHub"
         /></a>
-        <a href="documents/cover-letter/cover-letter.pdf" title="Cover Letter"
+        <a href="documents/cover-letter/cover-letter.pdf" title="Cover letter"
           ><img
             src="asset/img/cover_letter-removebg-preview.png"
-            alt="cover-letter"
+            alt="Cover letter"
         /></a>
         <a href="documents/resume/resume.pdf" title="Resume"
-          ><img src="asset/img/resume.png" alt="resume"
+          ><img src="asset/img/resume.png" alt="Resume"
         /></a>
-        <a href="#contact" title="Email"
-          ><img src="asset/img/email-removebg-preview.png" alt="email"
+        <a href="mailto:ayatnalkhatib@gmail.com" title="Email"
+          ><img src="asset/img/email-removebg-preview.png" alt="Email"
         /></a>
       </div>
-      <h6>&copy; 2025 Ayat Alkhatib</h6>
+      <h6>&copy; 2026 Ayat Alkhatib</h6>
     </footer>
 
-    <!-- Back to top button -->
-    <button id="backToTop">
-      <img src="asset/img/pointer-removebg-preview.png" alt="scrollarrow" />
+    <button id="backToTop" type="button" aria-label="Back to top">
+      <img src="asset/img/pointer-removebg-preview.png" alt="" />
     </button>
 
-    <!-- Scripts -->
-    <script src="asset/js/button.js"></script>
     <script src="asset/js/script.js"></script>
   </body>
 </html>

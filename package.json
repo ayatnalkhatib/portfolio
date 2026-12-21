@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/ayatnalkhatib/portfolio/issues"
   },
-  "homepage": "https://github.com/ayatnalkhatib/portfolio#readme"
+  "homepage": "https://github.com/ayatnalkhatib/portfolio#readme",
+  "devDependencies": {
+    "prettier": "3.10.3"
+  }
 }
